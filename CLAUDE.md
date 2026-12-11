@@ -37,7 +37,7 @@ src/
 
 ## Workflow con Claude Code
 1. Siempre trabajar en rama `dev`
-2. Claude edita archivos directamente en `/root/projects/riro-web`
+2. Claude edita archivos directamente en `/root/projects/riro/riro-web`
 3. Revisar cambios con `git diff` antes de commitear
 4. Commit descriptivo → push a dev
 5. Para producción: Pull Request dev → main en GitHub
